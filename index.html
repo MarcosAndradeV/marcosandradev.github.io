@@ -24,7 +24,6 @@
     <p id="greeting">Hi! My name is <strong>Marcos Vinicius Andrade Almeida</strong>.</p>
 
     <div class="social-links">
-        <a href="playground/" class="link-item">sel Playground (Wasm)</a>
         <a href="https://github.com/MarcosAndradeV" target="_blank" class="link-item">GitHub</a>
         <a href="https://linkedin.com/in/marcos-v-andrade-almeida" target="_blank" class="link-item">LinkedIn</a>
         <a href="mailto:mastermarcos1212@hotmail.com" class="link-item">Email</a>
@@ -65,16 +64,16 @@
         // Dark mode toggle
         const darkModeToggle = document.getElementById('dark-mode-toggle');
         const html = document.documentElement;
-        
+
         // Check for saved preference or system preference
-        const isDarkMode = localStorage.getItem('dark-mode') === 'true' || 
+        const isDarkMode = localStorage.getItem('dark-mode') === 'true' ||
                           (window.matchMedia('(prefers-color-scheme: dark)').matches && localStorage.getItem('dark-mode') !== 'false');
-        
+
         if (isDarkMode) {
             html.classList.add('dark-mode');
             darkModeToggle.textContent = '☀️';
         }
-        
+
         // Toggle dark mode
         darkModeToggle.addEventListener('click', () => {
             html.classList.toggle('dark-mode');
